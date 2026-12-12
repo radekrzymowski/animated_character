@@ -1,0 +1,21 @@
+# Animated Character
+
+Baza wiedzy i archiwum produkcyjne postaci animowanych w Blenderze (2D, 2.5D, 3D). Dokumentacja w języku polskim; terminologia angielska zachowana.
+
+## Indeks
+- [AGENTS.md](AGENTS.md) — zasady pracy dla asystentów
+- [Anatomia](docs/anatomia.md)
+- [Character Turnaround Sheet](docs/turnaround.md)
+- [A-pose / T-pose](docs/pozy-bazowe.md)
+- [Proces produkcji](docs/pipeline.md)
+- [Animacja 2D i 2.5D](docs/animacja-2d.md)
+- [Modelowanie i rigging 3D](docs/rigging-3d.md)
+- [Narzędzia i źródła](docs/zrodla.md)
+- [Kontrola jakości](docs/kontrola-jakosci.md)
+- [Projekt: kobieta o niebieskich włosach](characters/blue-haired-woman/README.md)
+- [Historia i wnioski](notes/dziennik.md)
+
+## Polityka archiwum
+Repozytorium jest publiczne. Zapisujemy autorskie notatki, linki, projekty, testy i materiały, których publikacja jest dozwolona. Nie publikujemy danych prywatnych, sekretów ani cudzych płatnych materiałów. Każdy materiał ma status: roboczy, zweryfikowany lub zaakceptowany. Zgodność wizualna nie oznacza zgodności geometrycznej.
+
+Indeks będzie rozszerzany w trakcie kolejnych prac, a nie automatycznie w tle.
