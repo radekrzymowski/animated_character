@@ -2,7 +2,7 @@
 Status: koncepcja graficzna, nie gotowy asset.
 ## Wygląd utrwalony w rozmowie
 Dorosła kobieta, jasna skóra, falowany niebieski bob z asymetryczną grzywką, pomarańczowe okulary w złotych oprawkach, drobne kolczyki, czarny golf, długi beżowy trencz, beżowe spodnie, czarny pasek ze złotą klamrą, jasne sneakersy. Styl półrealistyczny anime. Smukła sylwetka. Wiek wizualny 25–30 lat to szacunek, dokładny wzrost i wymiary nieuzgodnione.
-## Rejestr grafik (w rozmowie; binaria jeszcze nie w repo)
+## Rejestr grafik (odzyskane w archiwum; binaria jeszcze nie w repo)
 | ID | Materiał | Status |
 |---|---|---|
 | REF-01 | Portret kobiety z dzieckiem na balkonie | koncepcja |
@@ -20,3 +20,7 @@ Wspólny wzorzec anatomii i pozy, komplet widoków oraz ocena geometrii. Jeżeli
 ## Dokumentacja robocza
 - [Specyfikacja postaci](SPECYFIKACJA.md)
 - [Lista zadań i kryteria odbioru](PLAN_ZADAN.md) — aktualizować po każdym etapie.
+
+- [Manifest oryginałów i sumy kontrolne](reference/MANIFEST.md)
+- [Wzorzec i proporcje robocze](reference/WZORZEC.md)
+- [Narzędzia do budowy bazy](../../docs/narzedzia-bazy-postaci.md)

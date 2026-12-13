@@ -7,3 +7,6 @@
 - Użytkownik wymaga rzetelnej weryfikacji i ujawnienia istotnych wymagań przed realizacją. Krótkie odpowiedzi; pełna dokumentacja w repo. Nie łączyć z innymi projektami.
 ## 2026-12-13 – inicjalizacja repo
 Utworzono bazę wiedzy, rejestr źródeł, checklisty, brief i indeks. Materiały binarne z rozmowy nie zostały jeszcze przesłane. Repo publiczne; uwzględnić licencje i prywatność.
+
+## 2026-12-13 – realizacja etapu 01
+Odzyskano 9 grafik referencyjnych, GIF, 2 skrypty i 2 ZIP scen; archiwum i zagnieżdżone ZIP przeszły CRC. Zapisano rejestr SHA-256 w reference/MANIFEST.md. Binaria nieprzesłane. Wybrano REF-01 jako wzorzec twarzy i REF-06 jako wzorzec sylwetki. Porównano rozmiary obrysu i oszacowano proporcje widocznych punktów, bez zgadywania położenia zasłoniętych stawów. Wybrano roboczo MPFB + Rigify oraz alternatywną bazę Blender Studio. Dokumentacja producentów sprawdzona; docelowa wersja Blendera i test narzędzi niepotwierdzone. Etap 01: 5/7.

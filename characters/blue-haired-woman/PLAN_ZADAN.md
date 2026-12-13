@@ -1,5 +1,5 @@
 # Plan zadań — postać kobiety
-Wersja 1.0 | 2026-12-13
+Wersja 1.1 | 2026-12-13
 Cel: spójna, edytowalna i animowalna postać w Blenderze, zgodna z dotychczasową koncepcją.
 Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, lecz jeszcze nieodebrane). Aktualizować po każdym zadaniu. Nie oznaczać jako wykonane bez wyniku.
 ## 01. Specyfikacja i materiały
@@ -7,10 +7,11 @@ Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, le
 - [x] 01.02 Zapisać specyfikację roboczą (SPECYFIKACJA.md).
 - [x] 01.03 Utworzyć niniejszą listę zadań.
 - [ ] 01.04 Zebrać oryginalne grafiki i skrypty; zachować niezmienione pliki z identyfikatorami, wersjami i źródłami; wskazać braki.
-- [ ] 01.05 Wybrać wzorzec twarzy, fryzury, sylwetki i kostiumu; oznaczyć rozbieżności wcześniejszych widoków.
-- [ ] 01.06 Ustalić proporcje względne, ewentualnie wzrost i zakres ruchów; nie wymyślać zatwierdzonych wymiarów.
+- [x] 01.05 Wybrać wzorzec twarzy, fryzury, sylwetki i kostiumu; oznaczyć rozbieżności wcześniejszych widoków.
+- [x] 01.06 Ustalić proporcje względne, ewentualnie wzrost i zakres ruchów; nie wymyślać zatwierdzonych wymiarów.
 - [ ] 01.07 Sprawdzić dostępne modele bazowe, wtyczki i narzędzia; zweryfikować licencje, wersję Blendera, metodę i możliwość uzyskania spójnych widoków.
-**Odbiór:** jednoznaczny wzorzec, rejestr źródeł i decyzja o metodzie tworzenia bazy. 
+**Odbiór:** jednoznaczny wzorzec, rejestr źródeł i decyzja o metodzie tworzenia bazy.
+Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i proporcje](reference/WZORZEC.md). 01.04: zebrano i sprawdzono oryginalne materiały w ZIP; brak przesłania samych binariów do repo. 01.05–01.06 wykonane na poziomie wymagań roboczych: wzrost bezwzględny opcjonalny i niezatwierdzony, punkty zasłonięte do etapu 02. 01.07: [weryfikacja narzędzi](../../docs/narzedzia-bazy-postaci.md) zakończona dokumentacyjnie, brakuje wersji docelowej i testu w Blenderze.
 ## 02. Anatomia i baza postaci
 - [ ] 02.01 Opracować konstrukcję czaszki, szyi, klatki piersiowej, kręgosłupa i miednicy.
 - [ ] 02.02 Wyznaczyć proporcje ramion, przedramion, dłoni, ud, podudzi i stóp oraz punkty stawowe.
@@ -65,4 +66,4 @@ Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, le
 - [ ] 09.03 Zaktualizować dziennik, bazę wiedzy, checklisty i instrukcję odtworzenia.
 - [ ] 09.04 Zweryfikować commit na main, zaznaczyć ewentualne braki binarne i odbiór.
 ## Bieżące zadanie
-01.04 — zebranie oryginalnych materiałów. Etapy 02–09 pozostają otwarte. Weryfikacja rzeczywistej wersji Blendera, decyzje o technologii i wymiary nie są jeszcze zakończone. Nie przechodzić do długiej animacji bez testu ruchu.
+01.04 — dołączenie oryginałów do repo; 01.07 — weryfikacja wersji i test MPFB/Rigify w docelowym Blenderze. Etap 01: 5/7 zadań zakończonych; dwa otwarte z konkretnych przyczyn. Robocza metoda bazy: MPFB (alternatywa Human Base Meshes) i Rigify. Etap 02 może rozpocząć się po zapewnieniu dostępności bazy. Nie przechodzić do długiej animacji bez testu ruchu.

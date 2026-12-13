@@ -11,6 +11,8 @@ Baza wiedzy i archiwum produkcyjne postaci animowanych w Blenderze (2D, 2.5D, 3D
 - [Animacja 2D i 2.5D](docs/animacja-2d.md)
 - [Modelowanie i rigging 3D](docs/rigging-3d.md)
 - [Narzędzia i źródła](docs/zrodla.md)
+- [Narzędzia do budowy bazy postaci](docs/narzedzia-bazy-postaci.md)
+- [Plan produkcji kobiety](characters/blue-haired-woman/PLAN_ZADAN.md)
 - [Kontrola jakości](docs/kontrola-jakosci.md)
 - [Projekt: kobieta o niebieskich włosach](characters/blue-haired-woman/README.md)
 - [Historia i wnioski](notes/dziennik.md)
