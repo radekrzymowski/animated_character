@@ -1,0 +1,68 @@
+# Plan zadań — postać kobiety
+Wersja 1.0 | 2026-12-13
+Cel: spójna, edytowalna i animowalna postać w Blenderze, zgodna z dotychczasową koncepcją.
+Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, lecz jeszcze nieodebrane). Aktualizować po każdym zadaniu. Nie oznaczać jako wykonane bez wyniku.
+## 01. Specyfikacja i materiały
+- [x] 01.01 Odczytać repo i dotychczasowe ustalenia.
+- [x] 01.02 Zapisać specyfikację roboczą (SPECYFIKACJA.md).
+- [x] 01.03 Utworzyć niniejszą listę zadań.
+- [ ] 01.04 Zebrać oryginalne grafiki i skrypty; zachować niezmienione pliki z identyfikatorami, wersjami i źródłami; wskazać braki.
+- [ ] 01.05 Wybrać wzorzec twarzy, fryzury, sylwetki i kostiumu; oznaczyć rozbieżności wcześniejszych widoków.
+- [ ] 01.06 Ustalić proporcje względne, ewentualnie wzrost i zakres ruchów; nie wymyślać zatwierdzonych wymiarów.
+- [ ] 01.07 Sprawdzić dostępne modele bazowe, wtyczki i narzędzia; zweryfikować licencje, wersję Blendera, metodę i możliwość uzyskania spójnych widoków.
+**Odbiór:** jednoznaczny wzorzec, rejestr źródeł i decyzja o metodzie tworzenia bazy. 
+## 02. Anatomia i baza postaci
+- [ ] 02.01 Opracować konstrukcję czaszki, szyi, klatki piersiowej, kręgosłupa i miednicy.
+- [ ] 02.02 Wyznaczyć proporcje ramion, przedramion, dłoni, ud, podudzi i stóp oraz punkty stawowe.
+- [ ] 02.03 Przygotować bazę w neutralnej dopasowanej odzieży technicznej, bez płaszcza i akcesoriów; anatomia czytelna.
+- [ ] 02.04 Sprawdzić proporcje, równowagę, naturalny obrys przodu, tyłu i profili.
+- [ ] 02.05 Utrwalić parametry i wersję bazową.
+**Odbiór:** wspólna konstrukcja anatomiczna, nie zestaw niezależnych ilustracji.
+## 03. A-pose i pozycje techniczne
+- [ ] 03.01 Ustalić kąty ramion, rozstaw stóp, orientację dłoni i neutralną pozycję głowy.
+- [ ] 03.02 Wykonać A-pose bez zmian długości kończyn i proporcji twarzy.
+- [ ] 03.03 Sprawdzić osie stawów, położenie łopatek i rotację przedramion.
+- [ ] 03.04 Przygotować T-pose tylko jeżeli wymaga jej wybrany rig/retargeting; zapisać różnicę między rest pose a retarget pose.
+**Odbiór:** jedna powtarzalna poza referencyjna.
+## 04. Character Turnaround Sheet
+- [ ] 04.01 Ustalić stałą skalę, oś obrotu, kamerę ortograficzną i neutralne światło.
+- [ ] 04.02 Wykonać przód, lewy profil, tył, prawy profil z jednej bazy.
+- [ ] 04.03 Wykonać dodatkowe półprofile co 45° (roboczy cel: 8 widoków).
+- [ ] 04.04 Wyznaczyć wspólne linie stóp, czaszki, oczu, brody, barków, łokci, miednicy, kolan i kostek.
+- [ ] 04.05 Porównać obrysy i punkty w px oraz % wysokości; zapisać rzeczywiste odchylenia i poprawić niezgodności.
+- [ ] 04.06 Zapisać osobne widoki i arkusz zbiorczy; zaznaczyć które są rzeczywiście ortograficzne.
+**Odbiór:** zgodność geometryczna z jednej bazy albo jawnie oznaczona referencja koncepcyjna, bez udawania precyzji.
+## 05. Wygląd i kostium
+- [ ] 05.01 Utrwalić twarz, oczy bez okularów, brwi, usta, uszy i kształt fryzury.
+- [ ] 05.02 Przygotować detale dłoni, stóp oraz paletę.
+- [ ] 05.03 Opracować osobno golf, spodnie, pasek, buty, trencz i dodatki; zachować istniejący styl.
+- [ ] 05.04 Przygotować pełny ubrany turnaround z tej samej bazy, kontrolując krój, guziki i asymetrie.
+- [ ] 05.05 Przygotować neutralną twarz i arkusz podstawowych ekspresji.
+**Odbiór:** spójny wygląd we wszystkich widokach, bez zmiany tożsamości postaci.
+## 06. Asset produkcyjny (wybór techniki przed wykonaniem)
+- [ ] 06.01 Porównać 2D cut-out, 2.5D i 3D względem wymaganych ruchów i ujęć; zapisać decyzję.
+- [ ] 06.02 Dla 2D: przygotować warstwy RGBA, zasłonięte powierzchnie, kolejność i pivoty. Dla 3D: zbudować/pozyskać siatkę bazową, retopologię, UV i materiały; sprawdzić geometrię. Dla hybrydy połączyć odpowiednie elementy.
+- [ ] 06.03 Oddzielić ciało, włosy, odzież, okulary i dodatki na poziomie właściwym dla wybranej techniki.
+- [ ] 06.04 Uporządkować nazwy, skalę, ścieżki i zależności; sprawdzić import/zapis w Blenderze.
+**Odbiór:** edytowalny asset, komplet materiałów, bez brakujących tekstur.
+## 07. Rig i deformacje
+- [ ] 07.01 Zbudować hierarchię ciała z pivotami/kośćmi na stawach.
+- [ ] 07.02 Ustawić niezależny ruch głowy, tułowia, ramion i nóg, kontrolę dłoni oraz stóp; w 3D wagi i IK/FK, w 2D kontrola warstw i lokalnych deformacji.
+- [ ] 07.03 Skonfigurować mimikę (oczy, powieki, usta, żuchwa).
+- [ ] 07.04 Ustawić ruch wtórny włosów i płaszcza, kontrolę kolizji.
+- [ ] 07.05 Przetestować skręt, zgięcia, barki, kolana i zachowanie objętości; poprawić wagi/warstwy.
+**Odbiór:** kończyny poruszają się niezależnie, twarz nie rozciąga się, brak rażących przenikań.
+## 08. Testy animacji
+- [ ] 08.01 Krótki test przy nieruchomej kamerze: obrót głowy w obsługiwanym zakresie i mruganie.
+- [ ] 08.02 Test podniesienia ręki, zgięcia łokcia i naturalnego opuszczenia.
+- [ ] 08.03 Test kroku i przeniesienia ciężaru; kontrola kontaktu stóp z podłożem.
+- [ ] 08.04 Test połączonego ruchu z odzieżą i włosami (3–6 s).
+- [ ] 08.05 Zapisać klip, wyniki i poprawki; sprawdzić faktyczny render w Blenderze przed dłuższą animacją.
+**Odbiór:** zaakceptowany podgląd ruchu, nie falująca fotografia.
+## 09. Finalizacja i archiwizacja
+- [ ] 09.01 Sprawdzić kompletność projektu, wersję Blendera, zależności, zgodność eksportu i licencje.
+- [ ] 09.02 Zapisać plik .blend oraz wymagane assety, referencje, rig, skrypty i podglądy.
+- [ ] 09.03 Zaktualizować dziennik, bazę wiedzy, checklisty i instrukcję odtworzenia.
+- [ ] 09.04 Zweryfikować commit na main, zaznaczyć ewentualne braki binarne i odbiór.
+## Bieżące zadanie
+01.04 — zebranie oryginalnych materiałów. Etapy 02–09 pozostają otwarte. Weryfikacja rzeczywistej wersji Blendera, decyzje o technologii i wymiary nie są jeszcze zakończone. Nie przechodzić do długiej animacji bez testu ruchu.
