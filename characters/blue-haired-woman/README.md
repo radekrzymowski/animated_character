@@ -16,3 +16,7 @@ Dorosła kobieta, jasna skóra, falowany niebieski bob z asymetryczną grzywką,
 Docelowa technika 2D/2.5D/3D, wzrost, wymiary, rodzaj riggu, zakres ruchów, zatwierdzenie anatomii pod płaszczem. Wartość 170 cm z wcześniejszego arkusza nie została zatwierdzona. Nie zmieniać designu bez potrzeby.
 ## Następny warunek
 Wspólny wzorzec anatomii i pozy, komplet widoków oraz ocena geometrii. Jeżeli potrzebna pełna zgodność, widoki z jednego modelu 3D. Dla 2D zamiast tego osobne warstwy i potrzebne ujęcia, zależnie od scen.
+
+## Dokumentacja robocza
+- [Specyfikacja postaci](SPECYFIKACJA.md)
+- [Lista zadań i kryteria odbioru](PLAN_ZADAN.md) — aktualizować po każdym etapie.
