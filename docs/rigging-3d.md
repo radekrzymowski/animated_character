@@ -14,6 +14,10 @@ Przegląd: 2026-12-13. **Status: zweryfikowane w dokumentacji; bez próby na pos
 
 **Proponowana próba, jeżeli projekt pójdzie w 3D:** na kopii sceny z docelową wersją Blendera porównaj na tej samej krótkiej animacji płaszcz przenoszony samą armaturą i płaszcz na proxy Cloth. Wystarczą krok i zwrot tułowia. Zapisz wersję programu, liczbę wierzchołków proxy, czas bake oraz widoczne przenikanie przy rękawach, biodrach i między połami. Wynik ma pomóc wybrać metodę, nie przesądzać o kostiumie.
 
+### Alternatywa: jeden lekki model z modyfikatorami
+2026-12-13 — dokumentacja, bez benchmarku. Low-poly mesh może być właściwym modelem produkcyjnym, a nie osobnym proxy. Dla płaszcza można wypróbować kolejność Armature (jeśli potrzebna) → Cloth → Subdivision Surface → Solidify (jeśli potrzebna grubość). Materiał z normal/bump map zapewnia drobne detale bez dodatkowej geometrii; nie zastępuje jednak obrysu ani dużych fałd. Subdivision zwiększa geometrię na etapie ewaluacji/renderu, nie liczbę wierzchołków bazowej siatki. Siatka symulacji musi być wystarczająco gęsta i regularna, aby odtworzyć potrzebne fałdy i kolizje. Osobny proxy + Surface Deform stosować, gdy model renderowany wymaga niezależnej, szczegółowej geometrii. Porównać obie metody na tym samym ruchu, nie zakładać wyniku wydajności.
+Źródła: https://docs.blender.org/manual/en/4.5/modeling/modifiers/physics/cloth.html ; https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/subdivision_surface.html ; https://docs.blender.org/manual/en/latest/render/materials/components/displacement.html
+
 ## Testy
 A/T, uniesienie i zgięcie ręki, skręt tułowia, przysiad, krok, zwrot głowy, mruganie i mimika. Kontrola przenikania i objętości. Render ortograficznych widoków z jednego modelu.
 Źródła: https://studio.blender.org/training/realistic-human-research/use-of-base-meshes/ ; https://studio.blender.org/tools/pipeline-overview/asset-creation/rigging ; https://studio.blender.org/training/realistic-human-research/what-are-facs/
