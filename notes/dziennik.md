@@ -18,3 +18,6 @@ Sprawdzono dotychczasowe dokumenty i wyniki wyszukiwania źródeł OpenStax, ANS
 Opracowano konstrukcję anatomiczną i zasady umieszczania stawów na podstawie OpenStax; zapisano 30 miar ANSUR II z percentylami oraz ich relacjami do mediany wzrostu (wyłącznie porównawczo), pustymi polami pomiarowymi i metodyką. Dodano procedurę MPFB i kryteria odbioru. Lokalnie nie znaleziono blender ani bpy; wersja docelowa nadal nieznana. Nie utworzono modelu, nie wyznaczono faktycznych współrzędnych stawów. 02.01 wykonano jako projekt techniczny; 02.02 otwarte do pomiaru bazy. Etap 02: 1/5; łącznie 6/45. Nie zmieniono ustalonego designu.
 
 Scalono dokumentację z równoległym commitem 0f4d154 bez nadpisywania jego zmian dotyczących deformacji, parametrów i źródeł.
+
+## 2026-12-14 — rozszerzenie researchu na cały proces produkcji
+Dodano trzy dokumenty: dobór metody modelowania i gotowych zasobów, materiały/render i animacja 3D. Rozszerzono pipeline o Asset Browser, Link/Override, biblioteki wielokrotnego użytku, podział na ujęcia, automatyzację i priorytety. Zweryfikowano dokumentacyjnie kandydatów do wtyczek, mocap i narzędzi Blender Studio oraz źródła CC0. Nie instalowano, nie wykonano renderu ani benchmarku; nie zmieniono statusów odbioru postaci. Decyzje o strukturze, stylu i wdrożeniu pozostają propozycjami.
