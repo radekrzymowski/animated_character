@@ -31,3 +31,21 @@ P50 jest medianą pojedynczego wymiaru (wzrost 162,6 cm), a iloraz median NIE je
 
 ## Niezależne przeliczenie danych jednostkowych — 2026-12-14
 Później uzyskano kopię publicznego CSV kobiet i obliczono wszystkie 30 miar oraz percentyle indywidualnych proporcji. [Wyniki](ANSUR_PRZELICZENIE.csv), [metoda, różnice i źródła](PRZELICZENIA_AUDYT.md). Poprzednia tabela zachowana jako zestawienie wtórne; nie mieszać ilorazów median z medianami indywidualnych ilorazów.
+
+## Pierwsza próba pomiaru w Blenderze — 2026-12-14
+Status: procedura oparta na dokumentacji, nie wynik pomiaru HM08. Nie zmieniano OBJ ani jego punktów stawowych.
+
+1. Zaimportuj [HM08 v0.1](../assets/base_v01/README.md) do pustej sceny (Wavefront, Forward Y, Up Z, Scale 1; scena: Metric, Unit Scale 1). W widoku Front sprawdź, czy widać twarz, podłoże wypada przy Z=0, a wysokość obrysu niezmienionej siatki wynosi około **1,589787 m**. To kontrola importu względem [odczytu OBJ](../assets/base_v01/AUDYT.md), nie wzrost postaci ani odpowiednik ANSUR *stature*. Zapisz wersję Blendera i ustawienia importu. Jeśli wynik się nie zgadza, popraw import przed skalowaniem lub porównaniem proporcji.
+2. Pracuj na kopii pomiarowej. W widokach ortograficznych zaznacz punkty na faktycznej powierzchni ciała (bez stroju), a ich położenie potwierdź także w profilu lub półprofilu. Narzędzie **Measure** z przytrzymanym Ctrl przyciąga końce do krawędzi i wierzchołków; używaj go do kontroli odległości 3D, nie zamiast różnicy współrzędnych przy pomiarze pionowym lub poprzecznym. Najbliższy wierzchołek nie zawsze jest właściwym punktem. Jeżeli nie da się rzetelnie zlokalizować punktu albo odtworzyć pozy, zapisz przyczynę i zostaw wynik pusty. Nie wstawiaj do tej tabeli punktów z JOINTS.csv.
+3. Zacznij od czterech miar. Poniżej skrót służący do rozpoznania właściwej procedury; przed wpisem porównawczym sprawdź pełny opis i ilustrację w raporcie:
+
+| Miara (nr ANSUR II) | Co zaznaczyć i jak przygotować pozę | Strony drukowane |
+|---|---|---|
+| Szerokość kostna barków (8) | Oba wyrostki barkowe (*acromion*), pozycja siedząca wg protokołu. To nie zewnętrzna szerokość mięśni naramiennych. | 59–60 |
+| Acromion–radiale (3) | Wyrostek barkowy i boczny punkt orientacyjny głowy kości promieniowej przy łokciu; pozycja stojąca z opuszczonym ramieniem wg protokołu. | 49–50 |
+| Radiale–stylion (67) | Punkt przy łokciu i wyrostek rylcowaty kości promieniowej przy nadgarstku; ręka opuszczona, dłoń skierowana do przodu wg protokołu. | 177–178 |
+| Długość dłoni (44) | Stylion i koniec środkowego palca; dłoń oparta na stole wg protokołu. | 131–132 |
+
+4. Powtórz oznaczenie każdego punktu niezależnie i porównaj odczyty wg roboczego progu z metodyki. Zapisz wersję bazy, pozę i stronę ciała oraz widok z markerami. Wynik spoza P5–P95 to wskazówka do sprawdzenia punktu, pozy i zamierzonej stylizacji, nie polecenie zmiany geometrii.
+
+Źródła: [Gordon i in., NATICK/TR-15/007, rozdział IV](https://dacowits.defense.gov/LinkClick.aspx?fileticket=EbsKcm6A10U%3D&portalid=48#page=1), [import OBJ w Blenderze 5.0](https://docs.blender.org/manual/en/5.0/files/import_export/obj.html), [Measure, instrukcja Blender 4.5 LTS](https://docs.blender.org/manual/id/4.5/editors/3dview/toolbar/measure.html). Docelowa wersja programu i próba importu nadal do potwierdzenia.
