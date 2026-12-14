@@ -27,3 +27,6 @@ Pozyskano CC0 HM08 i źródłowe morfy MakeHuman. Zastosowano mieszankę neutral
 
 ## 2026-12-14 — audyt HM08 v0.1
 Ponownie odtworzono morfy i pozycje helperów ze źródeł, zweryfikowano OBJ, odcinki i wartości ANSUR z tabelą wtórną. Sprawdzono definicję domyślnego riggu MakeHuman; jego pozycje kości nie są zawsze tożsame z pojedynczymi helperami. [Raport](../characters/blue-haired-woman/assets/base_v01/AUDYT.md). Bez odbioru anatomii, testu Blender i zmiany modelu. Status 6/45.
+
+## 2026-12-14 — szeroki research artykułów i tutoriali
+Zapisano 233 unikalnych adresów po selekcji wyników wyszukiwania, w tym 4 dodatkowo otwarte teksty źródłowe. To strony, nie odrębne domeny. Nie przeczytano całych 233 materiałów; część to opisy kursów, poradniki z wideo i źródła wtórne. Opracowano wnioski dla modelowania, retopologii, mimiki, odzieży, włosów, scenografii, stylu anime, AI, automatyzacji i plan prób. Wykryto ograniczenie terytorialne licencji Hunyuan3D-2.1. Nie zmieniano assetów ani statusów odbioru.

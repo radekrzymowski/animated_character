@@ -27,3 +27,6 @@ Rigify, MPFB/MakeHuman, Mixamo, Blender Grease Pencil, Pose Shape Keys, narzędz
 
 ## Research produkcyjny — 2026-12-14
 Nowe dokumenty zawierają źródła przy poszczególnych technikach: [modelowanie obiektów](modelowanie-obiektow.md), [materiały i render](materialy-render.md), [animacja 3D](animacja-3d.md), [pipeline](pipeline.md). Priorytet źródeł: Blender Manual 4.5 LTS, Blender Studio, katalog Blender Extensions, oficjalne dokumentacje narzędzi i licencji (Poly Haven, ambientCG). Kandydaci AI/mocap nie są zatwierdzonymi zależnościami. Weryfikacja na podstawie wyników wyszukiwania dokumentacji; część stron nie otwierała się bezpośrednio. Wersja docelowa, instalacja, kompatybilność praktyczna i benchmarki otwarte.
+
+## Szeroki przegląd 2026-12-14
+[Katalog 233 stron](research-katalog.md), [wnioski i priorytety](research-wnioski.md). Status W oznacza przegląd opisu/fragmentu; T oznacza dodatkowe otwarcie tekstu. Nie liczono tłumaczeń jako odrębnych źródeł, nie oglądano pełnych filmów i nie testowano narzędzi. Licencję Hunyuan3D-2.1 sprawdzono bezpośrednio, wyłącza UE. Nie stosować tego wydania w Polsce na podstawie tej licencji.
