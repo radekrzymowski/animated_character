@@ -30,3 +30,6 @@ Ponownie odtworzono morfy i pozycje helperów ze źródeł, zweryfikowano OBJ, o
 
 ## 2026-12-14 — szeroki research artykułów i tutoriali
 Zapisano 233 unikalnych adresów po selekcji wyników wyszukiwania, w tym 4 dodatkowo otwarte teksty źródłowe. To strony, nie odrębne domeny. Nie przeczytano całych 233 materiałów; część to opisy kursów, poradniki z wideo i źródła wtórne. Opracowano wnioski dla modelowania, retopologii, mimiki, odzieży, włosów, scenografii, stylu anime, AI, automatyzacji i plan prób. Wykryto ograniczenie terytorialne licencji Hunyuan3D-2.1. Nie zmieniano assetów ani statusów odbioru.
+
+## 2026-12-14 — audyt rachunkowy
+Przeliczono ponownie OBJ, segmenty i zapisane proporcje referencji. Z publicznej kopii 1986 rekordów ANSUR II wyznaczono percentyle 30 miar i indywidualnych ilorazów do wzrostu; uwzględniono odmienną jednostkę rozstawu źrenic. [Raport](../characters/blue-haired-woman/anatomy/PRZELICZENIA_AUDYT.md). Bez zmiany geometrii i odbioru zadań.

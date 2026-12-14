@@ -37,3 +37,6 @@ Dokumentacja MakeHuman potwierdza kostki pomocnicze, ale domyślny rig korzysta 
 - https://ergoassessment.cam/ansur-2-data-explorer/
 - https://docs.blender.org/manual/en/4.2/files/import_export/obj.html
 Weryfikacja dokumentacyjna i obliczeniowa. Nie oznaczono dodatkowych zadań jako wykonane (6/45).
+
+## Dodatkowy audyt rachunkowy
+[Przeliczenie OBJ, segmentów, referencji i surowych danych ANSUR](../../anatomy/PRZELICZENIA_AUDYT.md). Rachunki zgodne w granicach zaokrągleń; brak zatwierdzenia anatomii.

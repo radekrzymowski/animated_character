@@ -28,3 +28,6 @@ P50 jest medianą pojedynczego wymiaru (wzrost 162,6 cm), a iloraz median NIE je
 - [U.S. Army, publikacja surowych danych i liczebność](https://www.army.mil/article-amp/188601/for_good_measure_natick_releases_raw_data_from_army_wide_anthropometric_survey)
 - [Penn State Open Design Lab, zbiór i podręcznik pomiarowy](https://www.openlab.psu.edu/datasets/ansur2/)
 - [ErgoAssessment, tabela percentyli wszystkich miar](https://ergoassessment.cam/ansur-2-data-explorer/) — wtórne zestawienie, bez niezależnego ponownego obliczenia.
+
+## Niezależne przeliczenie danych jednostkowych — 2026-12-14
+Później uzyskano kopię publicznego CSV kobiet i obliczono wszystkie 30 miar oraz percentyle indywidualnych proporcji. [Wyniki](ANSUR_PRZELICZENIE.csv), [metoda, różnice i źródła](PRZELICZENIA_AUDYT.md). Poprzednia tabela zachowana jako zestawienie wtórne; nie mieszać ilorazów median z medianami indywidualnych ilorazów.
