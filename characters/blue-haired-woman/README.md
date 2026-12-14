@@ -24,3 +24,8 @@ Wspólny wzorzec anatomii i pozy, komplet widoków oraz ocena geometrii. Jeżeli
 - [Manifest oryginałów i sumy kontrolne](reference/MANIFEST.md)
 - [Wzorzec i proporcje robocze](reference/WZORZEC.md)
 - [Narzędzia do budowy bazy](../../docs/narzedzia-bazy-postaci.md)
+
+## Etap 02 — anatomia
+- [Konstrukcja anatomiczna](anatomy/KONSTRUKCJA.md)
+- [Metodyka antropometrii](anatomy/ANTROPOMETRIA.md) i [tabela CSV](anatomy/ANTROPOMETRIA.csv)
+- [Procedura budowy i kontroli MPFB](anatomy/BAZA_MPFB.md)

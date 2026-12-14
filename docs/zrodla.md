@@ -20,3 +20,7 @@ Rigify, MPFB/MakeHuman, Mixamo, Blender Grease Pencil, Pose Shape Keys, narzędz
 - ANSUR II: [Defense Centers for Public Health](https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx) oraz [Penn State OPEN Design Lab](https://www.openlab.psu.edu/datasets/ansur2/). Zidentyfikowano populację i pola, nie przeanalizowano CSV.
 - Blender Studio: [Generic Retopology](https://studio.blender.org/training/realistic-human-research/retopology/), [Pose Shape Keys](https://studio.blender.org/tools/addons/pose_shape_keys), [EasyWeight](https://extensions.blender.org/add-ons/easyweight/). Dokumentacja i katalog rozszerzeń, bez instalacji.
 - Dokumentacja Blender 4.5 LTS: Armature, Bone Roll, Corrective Smooth — linki i procedura testowa w [rigging-3d.md](rigging-3d.md).
+
+- [Raport ANSUR II, NTIS](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA611869.xhtml) i [publikacja U.S. Army](https://www.army.mil/article-amp/188601/for_good_measure_natick_releases_raw_data_from_army_wide_anthropometric_survey): pochodzenie zbioru.
+- [ErgoAssessment](https://ergoassessment.cam/ansur-2-data-explorer/): wtórna tabela P5/P50/P95, 30 miar zapisanych dla projektu; brak ponownej kalkulacji z danych surowych.
+- [MPFB Modeling](https://static.makehumancommunity.org/mpfb/docs/characters/modeling.html) i [Model panel](https://github.com/makehumancommunity/mpfb2/blob/master/docs/ui/model/model.md): morfy, symetria i refit po zmianach kształtu. Nie testowano lokalnie.

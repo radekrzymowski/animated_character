@@ -1,5 +1,5 @@
 # Plan zadań — postać kobiety
-Wersja 1.1 | 2026-12-13
+Wersja 1.2 | 2026-12-14
 Cel: spójna, edytowalna i animowalna postać w Blenderze, zgodna z dotychczasową koncepcją.
 Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, lecz jeszcze nieodebrane). Aktualizować po każdym zadaniu. Nie oznaczać jako wykonane bez wyniku.
 ## 01. Specyfikacja i materiały
@@ -13,12 +13,13 @@ Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, le
 **Odbiór:** jednoznaczny wzorzec, rejestr źródeł i decyzja o metodzie tworzenia bazy.
 Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i proporcje](reference/WZORZEC.md). 01.04: zebrano i sprawdzono oryginalne materiały w ZIP; brak przesłania samych binariów do repo. 01.05–01.06 wykonane na poziomie wymagań roboczych: wzrost bezwzględny opcjonalny i niezatwierdzony, punkty zasłonięte do etapu 02. 01.07: [weryfikacja narzędzi](../../docs/narzedzia-bazy-postaci.md) zakończona dokumentacyjnie, brakuje wersji docelowej i testu w Blenderze.
 ## 02. Anatomia i baza postaci
-- [ ] 02.01 Opracować konstrukcję czaszki, szyi, klatki piersiowej, kręgosłupa i miednicy.
+- [x] 02.01 Opracować konstrukcję czaszki, szyi, klatki piersiowej, kręgosłupa i miednicy.
 - [ ] 02.02 Wyznaczyć proporcje ramion, przedramion, dłoni, ud, podudzi i stóp oraz punkty stawowe.
 - [ ] 02.03 Przygotować bazę w neutralnej dopasowanej odzieży technicznej, bez płaszcza i akcesoriów; anatomia czytelna.
 - [ ] 02.04 Sprawdzić proporcje, równowagę, naturalny obrys przodu, tyłu i profili.
 - [ ] 02.05 Utrwalić parametry i wersję bazową.
 **Odbiór:** wspólna konstrukcja anatomiczna, nie zestaw niezależnych ilustracji.
+02.01: wykonano projekt konstrukcji i lokalizacji osi ([KONSTRUKCJA.md](anatomy/KONSTRUKCJA.md)); nie oznacza to odbioru modelu. 02.02: zapisano 30 miar porównawczych oraz metodykę ([ANTROPOMETRIA.md](anatomy/ANTROPOMETRIA.md), [CSV](anatomy/ANTROPOMETRIA.csv)); otwarte pomiary i współrzędne stawów rzeczywistej bazy. 02.03–02.05: procedura [BAZA_MPFB.md](anatomy/BAZA_MPFB.md), brak modelu i weryfikacji.
 ## 03. A-pose i pozycje techniczne
 - [ ] 03.01 Ustalić kąty ramion, rozstaw stóp, orientację dłoni i neutralną pozycję głowy.
 - [ ] 03.02 Wykonać A-pose bez zmian długości kończyn i proporcji twarzy.
@@ -66,7 +67,7 @@ Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i
 - [ ] 09.03 Zaktualizować dziennik, bazę wiedzy, checklisty i instrukcję odtworzenia.
 - [ ] 09.04 Zweryfikować commit na main, zaznaczyć ewentualne braki binarne i odbiór.
 ## Bieżące zadanie
-01.04 — dołączenie oryginałów do repo; 01.07 — weryfikacja wersji i test MPFB/Rigify w docelowym Blenderze. Etap 01: 5/7 zadań zakończonych; dwa otwarte z konkretnych przyczyn. Robocza metoda bazy: MPFB (alternatywa Human Base Meshes) i Rigify. Etap 02 może rozpocząć się po zapewnieniu dostępności bazy. Nie przechodzić do długiej animacji bez testu ruchu.
+01.04 — dołączenie oryginałów do repo; 01.07 — weryfikacja wersji i test MPFB/Rigify w docelowym Blenderze. Etap 01: 5/7 zadań zakończonych; dwa otwarte z konkretnych przyczyn. Robocza metoda bazy: MPFB (alternatywa Human Base Meshes) i Rigify. Etap 02: 1/5; opracowanie 02.01 zapisane; 02.02 rozpoczęte dokumentacyjnie, brakuje pomiarów i centrów stawowych. Następny krok praktyczny: uruchomić MPFB w zgodnym Blenderze i dopasować bazę wg procedury. Łącznie 6/45 zakończonych zadań. Nie przechodzić do długiej animacji bez testu ruchu.
 
-### Uzupełnienie dokumentacyjne — 2026-12-14
-Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropometryczne](../../docs/anatomia.md) oraz [arkusz parametrów](reference/WZORZEC.md#arkusz-parametrów-etapu-02--2026-12-14). Nie oznaczono zadań jako wykonane: brak fizycznego modelu, współrzędnych stawów i pomiarów. Dla 07.05 przygotowano [testy deformacji i narzędzia](../../docs/rigging-3d.md). Blokady etapu 01 bez zmian.
+### Uzupełnienie dokumentacyjne — 2026-12-14 (research równoległy)
+Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropometryczne](../../docs/anatomia.md) oraz [arkusz parametrów](reference/WZORZEC.md#arkusz-parametrów-etapu-02--2026-12-14). W chwili tego researchu zadania pozostawały otwarte. Po uzupełnieniu projektu konstrukcji odnotowano 02.01 jako opracowane dokumentacyjnie; fizyczny model, współrzędne stawów i pomiary pozostają do wykonania. Dla 07.05 przygotowano [testy deformacji i narzędzia](../../docs/rigging-3d.md). Blokady etapu 01 bez zmian.

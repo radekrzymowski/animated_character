@@ -13,3 +13,8 @@ Odzyskano 9 grafik referencyjnych, GIF, 2 skrypty i 2 ZIP scen; archiwum i zagni
 
 ## 2026-12-14 — research anatomii, antropometrii i deformacji
 Sprawdzono dotychczasowe dokumenty i wyniki wyszukiwania źródeł OpenStax, ANSUR II, Blender Studio i Blender Manual. Rozwinięto konstrukcję anatomiczną, rozróżnienie landmarków od pivotów, metodę przyszłej analizy antropometrycznej oraz arkusz parametrów postaci (bez wymyślania wartości). Dodano procedurę porównania deformacji i dwa gotowe rozszerzenia do rozważenia. Część stron była dostępna tylko przez wyniki wyszukiwania; nie analizowano pełnego CSV ani nie testowano programu. Nie zmieniono stylu, techniki filmu, wersji Blendera, modelu ani statusów odbioru. Następnie: pozyskać bazę i wersję programu, zmierzyć parametry, przetestować ortograficzne widoki i ruch. 
+
+## 2026-12-14 — etap 02, konstrukcja i antropometria
+Opracowano konstrukcję anatomiczną i zasady umieszczania stawów na podstawie OpenStax; zapisano 30 miar ANSUR II z percentylami oraz ich relacjami do mediany wzrostu (wyłącznie porównawczo), pustymi polami pomiarowymi i metodyką. Dodano procedurę MPFB i kryteria odbioru. Lokalnie nie znaleziono blender ani bpy; wersja docelowa nadal nieznana. Nie utworzono modelu, nie wyznaczono faktycznych współrzędnych stawów. 02.01 wykonano jako projekt techniczny; 02.02 otwarte do pomiaru bazy. Etap 02: 1/5; łącznie 6/45. Nie zmieniono ustalonego designu.
+
+Scalono dokumentację z równoległym commitem 0f4d154 bez nadpisywania jego zmian dotyczących deformacji, parametrów i źródeł.
