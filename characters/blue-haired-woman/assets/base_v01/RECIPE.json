@@ -1,0 +1,44 @@
+{
+  "version": "0.1",
+  "source": "makehumancommunity/makehuman",
+  "license": "CC0-1.0",
+  "source_files": [
+    {
+      "path": "makehuman/data/3dobjs/base.obj",
+      "git_blob_sha": "d26635e9326e3cca30778fd7b9c00062b03cce09"
+    },
+    {
+      "path": "makehuman/data/targets/macrodetails/african-female-young.target",
+      "git_blob_sha": "a7d2b130667cc81ecd1ca0598da9be27bec1864a",
+      "weight": 0.3333333333333333,
+      "target_rows": 19158
+    },
+    {
+      "path": "makehuman/data/targets/macrodetails/asian-female-young.target",
+      "git_blob_sha": "f862c96add11c31ab1ca75c69e1c67ae5e0e3d5f",
+      "weight": 0.3333333333333333,
+      "target_rows": 19150
+    },
+    {
+      "path": "makehuman/data/targets/macrodetails/caucasian-female-young.target",
+      "git_blob_sha": "9d1f0cbeedc9a6a51abe33f1ebb5fa7c5a7edbf1",
+      "weight": 0.3333333333333333,
+      "target_rows": 19150
+    },
+    {
+      "path": "makehuman/data/targets/macrodetails/universal-female-young-averagemuscle-minweight.target",
+      "git_blob_sha": "7b4dfc290b1228f48f00e7b121ffe8932a7bbb75",
+      "weight": 0.25,
+      "target_rows": 6968
+    },
+    {
+      "path": "makehuman/data/targets/macrodetails/universal-female-young-averagemuscle-averageweight.target",
+      "git_blob_sha": "3f92e2939e50403aa89607e4889639ab337bcead",
+      "weight": 0.75,
+      "target_rows": 0
+    }
+  ],
+  "method": "base + sum of weighted zero-based vertex offsets, in native MakeHuman XYZ; transform to Blender metres (x/10,-z/10,(y-floor)/10); body faces only; preserve body indices; compact UV indices",
+  "floor_source_dm": -8.182899999999998,
+  "notes": "Neutral ancestry morph blend is a software default-like starting point, not a claim about character ancestry. Minweight weight 0.25 is provisional for a slightly slimmer test body. No other macro or detail targets applied; not equivalent to a full MPFB character. No approved height."
+}

@@ -1,5 +1,5 @@
 # Plan zadań — postać kobiety
-Wersja 1.2 | 2026-12-14
+Wersja 1.3 | 2026-12-14
 Cel: spójna, edytowalna i animowalna postać w Blenderze, zgodna z dotychczasową koncepcją.
 Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, lecz jeszcze nieodebrane). Aktualizować po każdym zadaniu. Nie oznaczać jako wykonane bez wyniku.
 ## 01. Specyfikacja i materiały
@@ -71,3 +71,6 @@ Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i
 
 ### Uzupełnienie dokumentacyjne — 2026-12-14 (research równoległy)
 Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropometryczne](../../docs/anatomia.md) oraz [arkusz parametrów](reference/WZORZEC.md#arkusz-parametrów-etapu-02--2026-12-14). W chwili tego researchu zadania pozostawały otwarte. Po uzupełnieniu projektu konstrukcji odnotowano 02.01 jako opracowane dokumentacyjnie; fizyczny model, współrzędne stawów i pomiary pozostają do wykonania. Dla 07.05 przygotowano [testy deformacji i narzędzia](../../docs/rigging-3d.md). Blokady etapu 01 bez zmian.
+
+### Pierwsza rzeczywista geometria — 2026-12-14
+[HM08 v0.1](assets/base_v01/README.md): wyeksportowano siatkę OBJ, pomierzono wysokość roboczą i odległości między kostkami stawowymi, zapisano współrzędne i raport topologii. 02.02 i 02.03 rozpoczęte praktycznie poza Blenderem, nadal otwarte: brak dopasowania do referencji, pomiarów powierzchniowych, stroju i kontroli w Blenderze. Liczba odebranych zadań pozostaje 6/45.

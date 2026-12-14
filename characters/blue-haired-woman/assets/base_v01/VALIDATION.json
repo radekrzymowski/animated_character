@@ -1,0 +1,122 @@
+{
+  "vertices": 13380,
+  "faces": 13378,
+  "quads": 13378,
+  "triangulated_faces": 26756,
+  "edges": 26756,
+  "boundary_edges": 0,
+  "nonmanifold_edges_gt2": 0,
+  "inconsistent_winding_shared_edges": 0,
+  "faces_with_repeated_vertex": 0,
+  "duplicate_faces": 0,
+  "height_m": 1.5897866666666665,
+  "bounds_m": [
+    [
+      -0.48536999999999997,
+      0.48536999999999997
+    ],
+    [
+      -0.29196999999999995,
+      0.08859500000000001
+    ],
+    [
+      0,
+      1.5897866666666665
+    ]
+  ],
+  "joint_cubes": 125,
+  "arm_angle_frontal_deg": [
+    42.48158164579853,
+    42.48158164579855
+  ],
+  "segments": [
+    {
+      "side": "l",
+      "segment": "upper_arm",
+      "from": "joint-l-shoulder",
+      "to": "joint-l-elbow",
+      "length_cm": 23.236,
+      "length_div_H": 0.14616
+    },
+    {
+      "side": "l",
+      "segment": "forearm",
+      "from": "joint-l-elbow",
+      "to": "joint-l-hand",
+      "length_cm": 21.059,
+      "length_div_H": 0.13246
+    },
+    {
+      "side": "l",
+      "segment": "hand_to_middle_tip",
+      "from": "joint-l-hand",
+      "to": "joint-l-finger-3-4",
+      "length_cm": 16.749,
+      "length_div_H": 0.10536
+    },
+    {
+      "side": "l",
+      "segment": "thigh",
+      "from": "joint-l-upper-leg",
+      "to": "joint-l-knee",
+      "length_cm": 37.13,
+      "length_div_H": 0.23356
+    },
+    {
+      "side": "l",
+      "segment": "shin",
+      "from": "joint-l-knee",
+      "to": "joint-l-ankle",
+      "length_cm": 37.912,
+      "length_div_H": 0.23848
+    },
+    {
+      "side": "r",
+      "segment": "upper_arm",
+      "from": "joint-r-shoulder",
+      "to": "joint-r-elbow",
+      "length_cm": 23.236,
+      "length_div_H": 0.14616
+    },
+    {
+      "side": "r",
+      "segment": "forearm",
+      "from": "joint-r-elbow",
+      "to": "joint-r-hand",
+      "length_cm": 21.059,
+      "length_div_H": 0.13246
+    },
+    {
+      "side": "r",
+      "segment": "hand_to_middle_tip",
+      "from": "joint-r-hand",
+      "to": "joint-r-finger-3-4",
+      "length_cm": 16.749,
+      "length_div_H": 0.10536
+    },
+    {
+      "side": "r",
+      "segment": "thigh",
+      "from": "joint-r-upper-leg",
+      "to": "joint-r-knee",
+      "length_cm": 37.13,
+      "length_div_H": 0.23356
+    },
+    {
+      "side": "r",
+      "segment": "shin",
+      "from": "joint-r-knee",
+      "to": "joint-r-ankle",
+      "length_cm": 37.912,
+      "length_div_H": 0.23848
+    }
+  ],
+  "checks_not_performed": [
+    "self-intersections",
+    "geometric zero-area faces",
+    "visual anatomy",
+    "Blender import",
+    "clothing",
+    "rigging and deformation"
+  ]
+}

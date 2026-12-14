@@ -1,0 +1,11 @@
+side,segment,from,to,length_cm,length_div_H
+l,upper_arm,joint-l-shoulder,joint-l-elbow,23.236,0.14616
+l,forearm,joint-l-elbow,joint-l-hand,21.059,0.13246
+l,hand_to_middle_tip,joint-l-hand,joint-l-finger-3-4,16.749,0.10536
+l,thigh,joint-l-upper-leg,joint-l-knee,37.13,0.23356
+l,shin,joint-l-knee,joint-l-ankle,37.912,0.23848
+r,upper_arm,joint-r-shoulder,joint-r-elbow,23.236,0.14616
+r,forearm,joint-r-elbow,joint-r-hand,21.059,0.13246
+r,hand_to_middle_tip,joint-r-hand,joint-r-finger-3-4,16.749,0.10536
+r,thigh,joint-r-upper-leg,joint-r-knee,37.13,0.23356
+r,shin,joint-r-knee,joint-r-ankle,37.912,0.23848

@@ -21,3 +21,6 @@ Scalono dokumentację z równoległym commitem 0f4d154 bez nadpisywania jego zmi
 
 ## 2026-12-14 — rozszerzenie researchu na cały proces produkcji
 Dodano trzy dokumenty: dobór metody modelowania i gotowych zasobów, materiały/render i animacja 3D. Rozszerzono pipeline o Asset Browser, Link/Override, biblioteki wielokrotnego użytku, podział na ujęcia, automatyzację i priorytety. Zweryfikowano dokumentacyjnie kandydatów do wtyczek, mocap i narzędzi Blender Studio oraz źródła CC0. Nie instalowano, nie wykonano renderu ani benchmarku; nie zmieniono statusów odbioru postaci. Decyzje o strukturze, stylu i wdrożeniu pozostają propozycjami.
+
+## 2026-12-14 — pierwszy model HM08 v0.1
+Pozyskano CC0 HM08 i źródłowe morfy MakeHuman. Zastosowano mieszankę neutralnych morfów dorosłej kobiety i roboczą redukcję masy; przygotowano rzeczywisty OBJ (13380 wierzchołków, 13378 ścian) oraz 125 kostek stawowych, pomiary odcinków i raport. Nie uruchomiono Blendera; brak dopasowania wizualnego i stroju, nie zamknięto 02.02/02.03. Szczegóły: [baza](../characters/blue-haired-woman/assets/base_v01/README.md).

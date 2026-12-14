@@ -18,3 +18,6 @@ Brak uruchomionego Blender/bpy w środowisku roboczym tej sesji (sprawdzono loka
 - https://github.com/makehumancommunity/mpfb2/blob/master/docs/ui/new_human/newhuman.md
 - https://github.com/makehumancommunity/mpfb2/blob/master/docs/ui/model/model.md
 - https://studio.blender.org/training/realistic-human-research/use-of-base-meshes/
+
+## Pierwszy podgląd geometryczny (2026-12-14)
+Dostępny [HM08 v0.1](../assets/base_v01/README.md) wykonany bez bpy z oryginalnych danych MakeHuman. To eksport siatki ciała, nie pełna baza MPFB. Dostarcza pierwszej rzeczywistej geometrii i punktów kostek stawowych; dalszy plan MPFB i kryteria odbioru pozostają aktualne.

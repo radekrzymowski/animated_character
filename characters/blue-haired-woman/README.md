@@ -29,3 +29,5 @@ Wspólny wzorzec anatomii i pozy, komplet widoków oraz ocena geometrii. Jeżeli
 - [Konstrukcja anatomiczna](anatomy/KONSTRUKCJA.md)
 - [Metodyka antropometrii](anatomy/ANTROPOMETRIA.md) i [tabela CSV](anatomy/ANTROPOMETRIA.csv)
 - [Procedura budowy i kontroli MPFB](anatomy/BAZA_MPFB.md)
+
+- [Pierwszy obiekt 3D: HM08 v0.1 (OBJ, pomiary i raport)](assets/base_v01/README.md)
