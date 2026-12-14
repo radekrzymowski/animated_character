@@ -67,3 +67,6 @@ Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i
 - [ ] 09.04 Zweryfikować commit na main, zaznaczyć ewentualne braki binarne i odbiór.
 ## Bieżące zadanie
 01.04 — dołączenie oryginałów do repo; 01.07 — weryfikacja wersji i test MPFB/Rigify w docelowym Blenderze. Etap 01: 5/7 zadań zakończonych; dwa otwarte z konkretnych przyczyn. Robocza metoda bazy: MPFB (alternatywa Human Base Meshes) i Rigify. Etap 02 może rozpocząć się po zapewnieniu dostępności bazy. Nie przechodzić do długiej animacji bez testu ruchu.
+
+### Uzupełnienie dokumentacyjne — 2026-12-14
+Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropometryczne](../../docs/anatomia.md) oraz [arkusz parametrów](reference/WZORZEC.md#arkusz-parametrów-etapu-02--2026-12-14). Nie oznaczono zadań jako wykonane: brak fizycznego modelu, współrzędnych stawów i pomiarów. Dla 07.05 przygotowano [testy deformacji i narzędzia](../../docs/rigging-3d.md). Blokady etapu 01 bez zmian.

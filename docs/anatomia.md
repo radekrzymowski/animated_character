@@ -21,3 +21,24 @@ Szczęka ma osobny ruch; oczy obracają się w oczodołach, powieki podążają 
 ## Materiały
 - OpenStax Anatomy and Physiology 2e: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
 - Blender Studio: https://studio.blender.org/training/realistic-human-research/design-sculpting/
+
+## Konstrukcja do modelowania i riggu — 2026-12-14
+Status: wnioski ze źródeł i procedura robocza, nie pomiar postaci. Nie wymaga budowania pełnego szkieletu medycznego jako osobnego assetu.
+| Obszar | Konstrukcja i konsekwencja produkcyjna |
+|---|---|
+| Czaszka i szyja | Oddziel objętość mózgoczaszki od części twarzowej, uwzględnij oczodoły i żuchwę. Oś głowy umieść względem podstawy czaszki, a nie środka twarzy. Żuchwa obraca się i przesuwa w stawach skroniowo-żuchwowych; prosty zawias jest przybliżeniem riggu. |
+| Tułów | W profilu zachowaj naturalne krzywizny szyjne, piersiowe i lędźwiowe. Klatka to przestrzenna bryła z mostkiem i żebrami, nie płaska elipsa; modeluj ją oddzielnie od miednicy, z elastycznym przejściem brzucha. |
+| Barki | Obojczyk i łopatka współpracują z ramieniem. Punkt acromion jest powierzchniowym landmarkiem, nie środkiem głowy kości ramiennej. Przy uniesieniu ręki kontroluj łopatkę, obojczyk i pachę. |
+| Miednica i biodra | Udo łączy się z panewką miednicy przez głowę kości udowej; krętarz większy leży bocznie od tego środka. Nie umieszczaj pivotu na obrysie biodra, pasku ani w kroku spodni. |
+| Kończyny górne | Łokieć i nadgarstek wyznacz na bazie kości; przedramię wymaga skrętu rozłożonego wzdłuż segmentu. Dłoń kontroluj w chwycie, w tym przeciwstawienie kciuka. |
+| Kończyny dolne | Kość udowa kieruje się ku kolanu; rzepka nie jest środkiem obrotu. Ustal kierunek zgięcia kolana i ustawienie stawu skokowego względem pięty. Osobno kontroluj przetaczanie przodostopia. |
+
+Źródła anatomiczne (OpenStax Anatomy and Physiology 2e, przegląd 2026-12-14): [czaszka](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull), [kręgosłup](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column), [klatka](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage), [barki](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle), [ręce](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), [miednica](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis), [nogi](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb).
+
+## Antropometria: dane zamiast uniwersalnych proporcji
+ANSUR II obejmuje 93 pomiary oraz 1986 kobiet i 4082 mężczyzn z personelu armii USA. Badanie 2010–2012. To próba zawodowa, nie norma dla wszystkich kobiet ani dla stylizowanej postaci. Używać do sprawdzania wiarygodności i zależności wymiarów, nie do narzucania wyglądu.
+- Oficjalne informacje i słownik: https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx
+- Dostęp do tabel i zastrzeżenia: https://www.openlab.psu.edu/datasets/ansur2/
+- Przed obliczeniami potwierdzić jednostki, definicje i pozycje pomiarowe; używać zmierzonego stature, nie deklarowanego Heightin. Przykładowe kolumny: acromionradialelength, radialestylionlength, biacromialbreadth, hipbreadth. Powierzchniowe długości segmentów nie są automatycznie długościami kości riggu.
+- Proponowana analiza: dla każdej osoby podzielić wybrany wymiar liniowy przez jej stature; obliczyć medianę i percentyle 5/95 stosunków, zapisać n, brakujące rekordy i metodę kwantyla. Nie składać sylwetki z niezależnych percentyli: współzmienność wymiarów ma znaczenie. Nie mieszać obwodów i szerokości. Nie porównywać projekcji A-pose do pomiaru ramion w innej pozycji bez korekty.
+- Status: zidentyfikowano dane i metodę. Nie pobrano ani nie obliczono rozkładów CSV; nie podajemy fikcyjnych wartości. Parametry konkretnej postaci: [WZORZEC.md](../characters/blue-haired-woman/reference/WZORZEC.md).

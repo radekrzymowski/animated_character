@@ -14,3 +14,9 @@ Data przeglądu: 2026-12-13. Linki sprawdzone w wynikach wyszukiwania; nie oznac
 Zweryfikowano dokumentację MPFB, Rigify, Human Base Meshes v1.4.1 i Mixamo. Szczegóły kompatybilności, licencji, rozróżnienia CC0/CC BY i decyzja robocza: [narzędzia-bazy-postaci.md](narzedzia-bazy-postaci.md). Test w docelowym Blenderze nadal otwarty.
 ## Kandydaci do dalszej weryfikacji
 Rigify, MPFB/MakeHuman, Mixamo, Blender Grease Pencil, Pose Shape Keys, narzędzia do retopologii i generowania warstw. Przed wyborem sprawdzić aktualną wersję, licencję, kompatybilność, przykładowy wynik i ograniczenia. Nie oznaczono jako zainstalowane ani przetestowane.
+
+## Uzupełnienie 2026-12-14
+- OpenStax Anatomy and Physiology 2e, rozdziały 7–8: konstrukcja osiowa i kończyny, rozróżnienie punktów powierzchniowych oraz środków stawów. Odnośniki tematyczne w [anatomia.md](anatomia.md).
+- ANSUR II: [Defense Centers for Public Health](https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx) oraz [Penn State OPEN Design Lab](https://www.openlab.psu.edu/datasets/ansur2/). Zidentyfikowano populację i pola, nie przeanalizowano CSV.
+- Blender Studio: [Generic Retopology](https://studio.blender.org/training/realistic-human-research/retopology/), [Pose Shape Keys](https://studio.blender.org/tools/addons/pose_shape_keys), [EasyWeight](https://extensions.blender.org/add-ons/easyweight/). Dokumentacja i katalog rozszerzeń, bez instalacji.
+- Dokumentacja Blender 4.5 LTS: Armature, Bone Roll, Corrective Smooth — linki i procedura testowa w [rigging-3d.md](rigging-3d.md).
