@@ -1,5 +1,5 @@
 # Specyfikacja postaci — kobieta o niebieskich włosach
-Wersja 0.2 | 2026-12-13 | ROBOCZY
+Wersja 0.3 | 2026-12-14 | ROBOCZY
 ## Cel
 Wielokrotnie używalna postać do filmu animowanego w Blenderze, zachowująca wygląd dotychczasowej koncepcji i umożliwiająca rzeczywisty ruch kończyn oraz mimikę. Nie deformować całej ilustracji w zastępstwie ruchu.
 ## Utrwalone cechy koncepcji
@@ -14,3 +14,6 @@ Twarz i styl: REF-01; sylwetka i kostium: REF-06; pozostałe widoki pomocnicze. 
 Komplet referencji, jednolita sylwetka i wygląd, możliwość niezależnej animacji stawów, poprawna mimika stosownie do zakresu i krótki test w Blenderze. Szczegóły: [PLAN_ZADAN.md](PLAN_ZADAN.md).
 ## Podstawa
 [Rejestr dotychczasowych grafik](README.md), [anatomia](../../docs/anatomia.md), [CTS](../../docs/turnaround.md), [pozy](../../docs/pozy-bazowe.md), [kontrola jakości](../../docs/kontrola-jakosci.md). Szczegóły wyboru referencji, pomiary względne i ich ograniczenia: [WZORZEC.md](reference/WZORZEC.md). Dane o wzroście anatomicznym i zakrytych stawach pozostają otwarte.
+
+## Etap 02
+Konstrukcja i układ osi: [KONSTRUKCJA.md](anatomy/KONSTRUKCJA.md). Dane porównawcze: [ANTROPOMETRIA.csv](anatomy/ANTROPOMETRIA.csv), metodologia i ograniczenia: [ANTROPOMETRIA.md](anatomy/ANTROPOMETRIA.md). Nie są to zatwierdzone wymiary postaci. H pozostaje niezatwierdzony; nie przyjmować mediany ANSUR jako wzrostu bohaterki. Pomiary 3D i model nadal otwarte.

@@ -14,3 +14,9 @@ Data przeglądu: 2026-12-13. Linki sprawdzone w wynikach wyszukiwania; nie oznac
 Zweryfikowano dokumentację MPFB, Rigify, Human Base Meshes v1.4.1 i Mixamo. Szczegóły kompatybilności, licencji, rozróżnienia CC0/CC BY i decyzja robocza: [narzędzia-bazy-postaci.md](narzedzia-bazy-postaci.md). Test w docelowym Blenderze nadal otwarty.
 ## Kandydaci do dalszej weryfikacji
 Rigify, MPFB/MakeHuman, Mixamo, Blender Grease Pencil, Pose Shape Keys, narzędzia do retopologii i generowania warstw. Przed wyborem sprawdzić aktualną wersję, licencję, kompatybilność, przykładowy wynik i ograniczenia. Nie oznaczono jako zainstalowane ani przetestowane.
+
+## Uzupełnienie 2026-12-14
+- [Raport ANSUR II, NTIS](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA611869.xhtml) i [publikacja U.S. Army](https://www.army.mil/article-amp/188601/for_good_measure_natick_releases_raw_data_from_army_wide_anthropometric_survey): pochodzenie zbioru.
+- [ErgoAssessment](https://ergoassessment.cam/ansur-2-data-explorer/): wtórna tabela P5/P50/P95, 30 miar zapisanych dla projektu; brak ponownej kalkulacji z danych surowych.
+- [MPFB Modeling](https://static.makehumancommunity.org/mpfb/docs/characters/modeling.html): morfy i symetria; [dokumentacja Model panel](https://github.com/makehumancommunity/mpfb2/blob/master/docs/ui/model/model.md): refit po zmianach kształtu. Nie testowano lokalnie.
+- Szczegółowa bibliografia anatomiczna w [anatomia.md](anatomia.md).

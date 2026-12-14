@@ -10,3 +10,6 @@ Utworzono bazę wiedzy, rejestr źródeł, checklisty, brief i indeks. Materiał
 
 ## 2026-12-13 – realizacja etapu 01
 Odzyskano 9 grafik referencyjnych, GIF, 2 skrypty i 2 ZIP scen; archiwum i zagnieżdżone ZIP przeszły CRC. Zapisano rejestr SHA-256 w reference/MANIFEST.md. Binaria nieprzesłane. Wybrano REF-01 jako wzorzec twarzy i REF-06 jako wzorzec sylwetki. Porównano rozmiary obrysu i oszacowano proporcje widocznych punktów, bez zgadywania położenia zasłoniętych stawów. Wybrano roboczo MPFB + Rigify oraz alternatywną bazę Blender Studio. Dokumentacja producentów sprawdzona; docelowa wersja Blendera i test narzędzi niepotwierdzone. Etap 01: 5/7.
+
+## 2026-12-14 — etap 02, konstrukcja i antropometria
+Opracowano konstrukcję anatomiczną i zasady umieszczania stawów na podstawie OpenStax; zapisano 30 miar ANSUR II z percentylami oraz ich relacjami do mediany wzrostu (wyłącznie porównawczo), pustymi polami pomiarowymi i metodyką. Dodano procedurę MPFB i kryteria odbioru. Lokalnie nie znaleziono blender ani bpy; wersja docelowa nadal nieznana. Nie utworzono modelu, nie wyznaczono faktycznych współrzędnych stawów. 02.01 wykonano jako projekt techniczny; 02.02 otwarte do pomiaru bazy. Etap 02: 1/5; łącznie 6/45. Nie zmieniono ustalonego designu.

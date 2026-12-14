@@ -5,6 +5,7 @@ Baza wiedzy i archiwum produkcyjne postaci animowanych w Blenderze (2D, 2.5D, 3D
 ## Indeks
 - [AGENTS.md](AGENTS.md) — zasady pracy dla asystentów
 - [Anatomia](docs/anatomia.md)
+- [Antropometria i konstrukcja modelu kobiety](characters/blue-haired-woman/anatomy/ANTROPOMETRIA.md)
 - [Character Turnaround Sheet](docs/turnaround.md)
 - [A-pose / T-pose](docs/pozy-bazowe.md)
 - [Proces produkcji](docs/pipeline.md)

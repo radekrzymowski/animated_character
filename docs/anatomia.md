@@ -21,3 +21,14 @@ Szczęka ma osobny ruch; oczy obracają się w oczodołach, powieki podążają 
 ## Materiały
 - OpenStax Anatomy and Physiology 2e: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
 - Blender Studio: https://studio.blender.org/training/realistic-human-research/design-sculpting/
+
+## Uzupełnienie 2026-12-14 — anatomia 3D i antropometria
+Zewnętrzne punkty antropometryczne (acromion, trochanterion, nadkłykieć, kostka boczna) nie są środkami obrotu stawów. Dla riggu potrzebne są wewnętrzne centra i osie wyznaczone z dopasowanego modelu oraz anatomii, następnie zweryfikowane ruchowo. Miary długości zależą od definicji i pozy pomiarowej. Nie utożsamiać proporcji obrysu z odzieżą z ciałem. Percentyle pojedynczych wymiarów nie są niezależnymi suwakami ciała i nie określają normy klinicznej. Przykład wdrożenia: [konstrukcja](../characters/blue-haired-woman/anatomy/KONSTRUKCJA.md) i [dane antropometryczne](../characters/blue-haired-woman/anatomy/ANTROPOMETRIA.md).
+Źródła dodatkowe:
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull
+- https://openstax.org/books/anatomy-and-physiology/pages/7-3-the-vertebral-column
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis
+- https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb
