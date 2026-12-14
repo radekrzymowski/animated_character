@@ -74,3 +74,6 @@ Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropom
 
 ### Pierwsza rzeczywista geometria — 2026-12-14
 [HM08 v0.1](assets/base_v01/README.md): wyeksportowano siatkę OBJ, pomierzono wysokość roboczą i odległości między kostkami stawowymi, zapisano współrzędne i raport topologii. 02.02 i 02.03 rozpoczęte praktycznie poza Blenderem, nadal otwarte: brak dopasowania do referencji, pomiarów powierzchniowych, stroju i kontroli w Blenderze. Liczba odebranych zadań pozostaje 6/45.
+
+### Audyt HM08 v0.1 — 2026-12-14
+[Wyniki audytu](assets/base_v01/AUDYT.md): potwierdzono liczby, odtwarzalność i spójność siatki, zgodność 30 trójek percentyli ze źródłem wtórnym. Zidentyfikowano ograniczenia mapowania helperów do riggu, potrzebę pomiarów powierzchniowych oraz brak kontroli wizualnej. Nie zmieniono statusów 02.02–02.05.
