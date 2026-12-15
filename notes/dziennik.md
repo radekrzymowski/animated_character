@@ -33,3 +33,6 @@ Zapisano 233 unikalnych adresów po selekcji wyników wyszukiwania, w tym 4 doda
 
 ## 2026-12-14 — audyt rachunkowy
 Przeliczono ponownie OBJ, segmenty i zapisane proporcje referencji. Z publicznej kopii 1986 rekordów ANSUR II wyznaczono percentyle 30 miar i indywidualnych ilorazów do wzrostu; uwzględniono odmienną jednostkę rozstawu źrenic. [Raport](../characters/blue-haired-woman/anatomy/PRZELICZENIA_AUDYT.md). Bez zmiany geometrii i odbioru zadań.
+
+## 2026-12-15 — audyt materiałów i spójności
+[Raport](../docs/audyt-2026-12-15.md). Ponowny odczyt OBJ: brak niemanifold wierzchołków, zerowych pól i zdegenerowanych UV; dwa symetryczne wydłużone trójkąty w podziale kontrolnym. CSV: zgodność zaokrągleń i statusów. 89 odnośników wewnętrznych prowadzi do istniejących ścieżek. Katalog 233 URL, tylko 4 historyczne T; wyrywkowa weryfikacja dokumentacji, nie pełne sprawdzenie wszystkich stron. Wykryto niezgodność enumu Eevee, ryzyko usuwania sceny, zależność GUI, pominięcie 24 GB VRAM TRELLIS.2. Skorygowano stan planu/specyfikacji, ostrzeżenia i wnioski. Nie zmieniano modelu ani historycznych skryptów, nie testowano Blendera. 6/45.

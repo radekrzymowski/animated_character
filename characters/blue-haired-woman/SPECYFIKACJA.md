@@ -1,5 +1,5 @@
 # Specyfikacja postaci — kobieta o niebieskich włosach
-Wersja 0.3 | 2026-12-14 | ROBOCZY
+Wersja 0.4 | 2026-12-15 | ROBOCZY
 ## Cel
 Wielokrotnie używalna postać do filmu animowanego w Blenderze, zachowująca wygląd dotychczasowej koncepcji i umożliwiająca rzeczywisty ruch kończyn oraz mimikę. Nie deformować całej ilustracji w zastępstwie ruchu.
 ## Utrwalone cechy koncepcji
@@ -16,4 +16,4 @@ Komplet referencji, jednolita sylwetka i wygląd, możliwość niezależnej anim
 [Rejestr dotychczasowych grafik](README.md), [anatomia](../../docs/anatomia.md), [CTS](../../docs/turnaround.md), [pozy](../../docs/pozy-bazowe.md), [kontrola jakości](../../docs/kontrola-jakosci.md). Szczegóły wyboru referencji, pomiary względne i ich ograniczenia: [WZORZEC.md](reference/WZORZEC.md). Dane o wzroście anatomicznym i zakrytych stawach pozostają otwarte.
 
 ## Etap 02
-Konstrukcja i układ osi: [KONSTRUKCJA.md](anatomy/KONSTRUKCJA.md). Dane porównawcze: [ANTROPOMETRIA.csv](anatomy/ANTROPOMETRIA.csv), metodologia i ograniczenia: [ANTROPOMETRIA.md](anatomy/ANTROPOMETRIA.md). Nie są to zatwierdzone wymiary postaci. H pozostaje niezatwierdzony; nie przyjmować mediany ANSUR jako wzrostu bohaterki. Pomiary 3D i model nadal otwarte.
+Konstrukcja i układ osi: [KONSTRUKCJA.md](anatomy/KONSTRUKCJA.md). Dane porównawcze: [ANTROPOMETRIA.csv](anatomy/ANTROPOMETRIA.csv), metodologia i ograniczenia: [ANTROPOMETRIA.md](anatomy/ANTROPOMETRIA.md). Nie są to zatwierdzone wymiary postaci. H pozostaje niezatwierdzony; nie przyjmować mediany ANSUR jako wzrostu bohaterki. Istnieje próbna siatka [HM08 v0.1](assets/base_v01/README.md) z pomiarami helperów; pomiary powierzchniowe, dopasowanie do referencji, pełna baza MPFB/.blend i odbiór anatomii pozostają otwarte. [Audyt](../../docs/audyt-2026-12-15.md).

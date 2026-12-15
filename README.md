@@ -20,6 +20,7 @@ Baza wiedzy i archiwum produkcyjne postaci animowanych w Blenderze (2D, 2.5D, 3D
 - [Narzędzia do budowy bazy postaci](docs/narzedzia-bazy-postaci.md)
 - [Plan produkcji kobiety](characters/blue-haired-woman/PLAN_ZADAN.md)
 - [Kontrola jakości](docs/kontrola-jakosci.md)
+- [Audyt materiałów — 2026-12-15](docs/audyt-2026-12-15.md)
 - [Projekt: kobieta o niebieskich włosach](characters/blue-haired-woman/README.md)
 - [Historia i wnioski](notes/dziennik.md)
 

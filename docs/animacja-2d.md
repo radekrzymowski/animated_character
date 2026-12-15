@@ -8,3 +8,6 @@ root > pelvis > torso > neck > head; torso > upper_arm > forearm > hand; pelvis 
 ## Próba animacji
 Najpierw ruch głowy, osobno zgięcie ręki, następnie krok i przeniesienie ciężaru. Kamera nieruchoma na potrzeby testu, żeby nie maskowała błędów. Porównaj proporcje twarzy i długości segmentów z klatką bazową. Cała grafika nie może falować zamiast ruchu kończyn.
 Źródła: https://docs.toonboom.com/help/harmony-24/premium/getting-started/character-building.html ; https://docs.toonboom.com/help/harmony-24/advanced/getting-started/deformation.html
+
+## Ostrzeżenie dotyczące historycznych skryptów — 2026-12-15
+Oba skrypty experiments/early-2d usuwają zaznaczone po zaznaczeniu wszystkich obiekty aktywnej sceny; uruchamiać wyłącznie w nowym pliku testowym lub kopii. postac_2d.py ma błędne założenie o wspólnym identyfikatorze Eevee (4.2–4.5: BLENDER_EEVEE_NEXT, nowsze 5.1/5.2: BLENDER_EEVEE) i bezwarunkowo korzysta z ekranu, którego może nie być w background. Nie traktować ich jako skryptów produkcyjnych; [audyt](audyt-2026-12-15.md). Zachowano historyczne pliki bez zmian, nie przetestowano poprawionej implementacji.

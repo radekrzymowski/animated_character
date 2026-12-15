@@ -284,3 +284,6 @@ Status W = sprawdzono wynik/opis/fragment, nie cały artykuł ani nagranie; T = 
 | 231 | [API quickstart](https://docs.blender.org/api/main/info_quickstart.html) | W |
 | 232 | [API 5.0](https://docs.blender.org/api/5.0/info_tips_and_tricks.html) | W |
 | 233 | [Ścieżki nauki](https://www.cgcookie.com/pages/learning-paths) | W |
+
+## Audyt katalogu 2026-12-15
+Potwierdzono 233 różne URL (32 hosty), 229 W i 4 T. Nie potwierdzono pełnej treści ani dostępności wszystkich URL. Cztery wpisy instrukcji korzystają z /UATEST/; preferować wersjonowane adresy produkcyjne po sprawdzeniu dostępności, nie usuwać bez dowodu niedostępności. Priorytetowe metody i wymagania sprzętowe zweryfikowano wyrywkowo; [raport](audyt-2026-12-15.md). Przy dalszej pracy wpisy uzupełniać o datę sprawdzenia, wersję, licencję i wynik testu, jeżeli dotyczy. Statusy W/T zachowano jako historyczne, nie podniesiono zbiorczo.

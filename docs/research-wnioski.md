@@ -39,3 +39,6 @@ Status: dokumentacja i propozycje testów. [Katalog 233 adresów](research-katal
 | 7 | Retarget ruchu i późniejszy lip sync | Kontakt stóp, cleanup, synchronizacja |
 | 8 | AI dla prostych rekwizytów | Licencja, VRAM, wynik i koszt poprawek |
 Nie zmieniono wyboru artystycznego ani statusu zadań. Przed instalacją sprawdzić aktualną wersję narzędzia i Blendera.
+
+## Korekta po audycie 2026-12-15
+TRELLIS.2 w standardowym workflow deklaruje NVIDIA z min. 24 GB VRAM; przetestowano Linux i A100/H100. Nie kwalifikować jako lokalnej opcji dla GPU 8 GB bez odrębnej udokumentowanej implementacji. TripoSR i SF3D deklarują ok. 6 GB VRAM dla pojedynczego obrazu w ustawieniach domyślnych, ale wymagają próby i pozostawienia zapasu pamięci. SF3D ma odrębną licencję Stability AI, nie MIT. [TRELLIS.2](https://github.com/microsoft/TRELLIS.2), [TripoSR](https://github.com/VAST-AI-Research/TripoSR), [SF3D](https://github.com/Stability-AI/stable-fast-3d), [SF3D LICENSE](https://github.com/Stability-AI/stable-fast-3d/blob/main/LICENSE.md). Ponownie potwierdzono ograniczenie terytorialne Hunyuan3D-2.1, w tym wyniki (sekcja 5c). Nie instalowano żadnego narzędzia. [Pełny audyt](audyt-2026-12-15.md).

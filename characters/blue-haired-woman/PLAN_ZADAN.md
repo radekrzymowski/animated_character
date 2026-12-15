@@ -1,5 +1,5 @@
 # Plan zadań — postać kobiety
-Wersja 1.3 | 2026-12-14
+Wersja 1.4 | 2026-12-15
 Cel: spójna, edytowalna i animowalna postać w Blenderze, zgodna z dotychczasową koncepcją.
 Statusy: [x] wykonane i udokumentowane; [ ] do wykonania (także rozpoczęte, lecz jeszcze nieodebrane). Aktualizować po każdym zadaniu. Nie oznaczać jako wykonane bez wyniku.
 ## 01. Specyfikacja i materiały
@@ -19,7 +19,7 @@ Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i
 - [ ] 02.04 Sprawdzić proporcje, równowagę, naturalny obrys przodu, tyłu i profili.
 - [ ] 02.05 Utrwalić parametry i wersję bazową.
 **Odbiór:** wspólna konstrukcja anatomiczna, nie zestaw niezależnych ilustracji.
-02.01: wykonano projekt konstrukcji i lokalizacji osi ([KONSTRUKCJA.md](anatomy/KONSTRUKCJA.md)); nie oznacza to odbioru modelu. 02.02: zapisano 30 miar porównawczych oraz metodykę ([ANTROPOMETRIA.md](anatomy/ANTROPOMETRIA.md), [CSV](anatomy/ANTROPOMETRIA.csv)); otwarte pomiary i współrzędne stawów rzeczywistej bazy. 02.03–02.05: procedura [BAZA_MPFB.md](anatomy/BAZA_MPFB.md), brak modelu i weryfikacji.
+02.01: wykonano projekt konstrukcji i lokalizacji osi ([KONSTRUKCJA.md](anatomy/KONSTRUKCJA.md)); nie oznacza to odbioru modelu. 02.02: zapisano 30 miar porównawczych oraz metodykę ([ANTROPOMETRIA.md](anatomy/ANTROPOMETRIA.md), [CSV](anatomy/ANTROPOMETRIA.csv)); istnieją robocze współrzędne 125 helperów HM08, lecz pomiary powierzchniowe i weryfikacja środków/osi stawów są otwarte. 02.03–02.05: procedura [BAZA_MPFB.md](anatomy/BAZA_MPFB.md); istnieje próbny OBJ, brak zatwierdzonej bazy MPFB/.blend, stroju i weryfikacji.
 ## 03. A-pose i pozycje techniczne
 - [ ] 03.01 Ustalić kąty ramion, rozstaw stóp, orientację dłoni i neutralną pozycję głowy.
 - [ ] 03.02 Wykonać A-pose bez zmian długości kończyn i proporcji twarzy.
@@ -67,7 +67,7 @@ Wyniki 01.04–01.06: [manifest materiałów](reference/MANIFEST.md), [wzorzec i
 - [ ] 09.03 Zaktualizować dziennik, bazę wiedzy, checklisty i instrukcję odtworzenia.
 - [ ] 09.04 Zweryfikować commit na main, zaznaczyć ewentualne braki binarne i odbiór.
 ## Bieżące zadanie
-01.04 — dołączenie oryginałów do repo; 01.07 — weryfikacja wersji i test MPFB/Rigify w docelowym Blenderze. Etap 01: 5/7 zadań zakończonych; dwa otwarte z konkretnych przyczyn. Robocza metoda bazy: MPFB (alternatywa Human Base Meshes) i Rigify. Etap 02: 1/5; opracowanie 02.01 zapisane; 02.02 rozpoczęte dokumentacyjnie, brakuje pomiarów i centrów stawowych. Następny krok praktyczny: uruchomić MPFB w zgodnym Blenderze i dopasować bazę wg procedury. Łącznie 6/45 zakończonych zadań. Nie przechodzić do długiej animacji bez testu ruchu.
+01.04 — dołączenie oryginałów do repo; 01.07 — weryfikacja wersji i test MPFB/Rigify w docelowym Blenderze. Etap 01: 5/7 zadań zakończonych; dwa otwarte z konkretnych przyczyn. Robocza metoda bazy: MPFB (alternatywa Human Base Meshes) i Rigify. Etap 02: 1/5; opracowanie 02.01 zapisane; 02.02 rozpoczęte dokumentacyjnie, istnieją punkty pomocnicze i wstępne odcinki HM08, brakuje pomiarów powierzchniowych oraz zatwierdzenia centrów i osi stawowych. Następny krok praktyczny: uruchomić MPFB w zgodnym Blenderze i dopasować bazę wg procedury. Łącznie 6/45 zakończonych zadań. Nie przechodzić do długiej animacji bez testu ruchu.
 
 ### Uzupełnienie dokumentacyjne — 2026-12-14 (research równoległy)
 Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropometryczne](../../docs/anatomia.md) oraz [arkusz parametrów](reference/WZORZEC.md#arkusz-parametrów-etapu-02--2026-12-14). W chwili tego researchu zadania pozostawały otwarte. Po uzupełnieniu projektu konstrukcji odnotowano 02.01 jako opracowane dokumentacyjnie; fizyczny model, współrzędne stawów i pomiary pozostają do wykonania. Dla 07.05 przygotowano [testy deformacji i narzędzia](../../docs/rigging-3d.md). Blokady etapu 01 bez zmian.
@@ -77,3 +77,6 @@ Przygotowano podstawy do 02.01/02.02: [konstrukcja anatomii i źródła antropom
 
 ### Audyt HM08 v0.1 — 2026-12-14
 [Wyniki audytu](assets/base_v01/AUDYT.md): potwierdzono liczby, odtwarzalność i spójność siatki, zgodność 30 trójek percentyli ze źródłem wtórnym. Zidentyfikowano ograniczenia mapowania helperów do riggu, potrzebę pomiarów powierzchniowych oraz brak kontroli wizualnej. Nie zmieniono statusów 02.02–02.05.
+
+### Audyt 2026-12-15
+[Raport](../../docs/audyt-2026-12-15.md). Rachunki zgodne w granicach zaokrągleń; podstawowa siatka spójna, dwa wydłużone trójkąty do lokalnej oceny. Nie odbierano anatomii, riggu ani nowych zadań. Status 6/45.
